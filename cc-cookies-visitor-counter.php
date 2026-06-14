@@ -5,7 +5,7 @@
  * Description:       Count daily unique visitors with a browser cookie UUID and display total or today counts with shortcodes.
  * Version:           1.0.0
  * Requires at least: 6.8
- * Requires PHP:      8.5
+ * Requires PHP:      8.3
  * Author:            cclin
  * Author URI:        https://cclin.cc/
  * License:           GPLv2 or later
